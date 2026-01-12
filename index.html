@@ -24,27 +24,28 @@
       </div>
       <div class="header-principal-derecha">
         <button class="btn-transporte">Transporte</button>
-        <div class="dropdown-tours">
-          <button class="btn-tours">Tours</button>
-          <div class="dropdown-content">
-            <a href="#imperdibles">Tours imperdibles de Oaxaca</a>
-            <a href="#dia-muertos">Tours de Día de muertos 2025</a>
-            <a href="#experiencias">Experiencias a tu medida</a>
+        <div class="menu-desplegable-tours">
+          <button class="btn-tours">
+            Tours <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <div class="menu-desplegable-contenido-tours">
+            <a href="./ToursImperdibles.html">Tours imperdibles de Oaxaca</a>
+            <a href="./DiaDeMuertos.html">Tours de Día de muertos 2025</a>
+            <a href="./Experiencias.html">Experiencias a tu medida</a>
           </div>
         </div>
-
-        <i class="fa-solid fa-bars"></i>
       </div>
     </header>
 
     <main>
-      <section class="hero-section">
+      <section class="primer-seccion-principal">
         <img
           src="./imagenes/Principal4.jpg"
           alt="Imagen principal"
-          class="hero-image"
+          class="primer-seccion-imagen-principal"
         />
-        <div class="hero-content">
+        <div class="primer-contenido-principal">
           <h1 class="mochiy-pop-one-regular">Corporativo Rolan</h1>
           <h1 class="subtitulo">
             Tu socio experto en transporte, tours y experiencias de viaje
@@ -53,91 +54,95 @@
           <button class="explora-servicios">Explora nuestros servicios</button>
           <button class="contactanos">Contáctanos</button>
         </div>
-        <button class="scroll-down-btn" id="scrollBtn">
+        <button class="boton-scroll-abajo" id="botonScroll">
           <i class="fa-solid fa-chevron-down"></i>
         </button>
       </section>
 
       <section class="contenido-siguiente" id="contenidoSiguiente">
-        <div class="cards-grid">
-          <article class="card">
+        <div class="cuadricula-tarjetas">
+          <article class="tarjeta">
             <img
               src="./imagenes/LogoRolanTours.png"
               alt="Imagen rolan tours principal"
-              class="card-image"
+              class="imagen-tarjeta"
             />
-            <div class="card-content">
-              <h3 class="card-title">Los expertos en Oaxaca</h3>
-              <p class="card-description card1">
+            <div class="contenido-tarjeta">
+              <h3 class="titulo-tarjeta">Los expertos en Oaxaca</h3>
+              <p class="descripcion-tarjeta tarjeta1">
                 Aventura y tradición en cada rincón de Oaxaca. Descubre rutas
                 diseñadas por expertos locales para vivir la auténtica cultura
                 oaxaqueña.
               </p>
-              <a href="./ExplorarTours.html" class="card-link"
+              <a href="./ExplorarTours.html" class="enlace-tarjeta"
                 >Explora nuestros tours</a
               >
             </div>
           </article>
 
-          <article class="card">
+          <article class="tarjeta">
             <img
               src="./imagenes/logo-rolan-transporte.png"
               alt="Imagen rolan tours principal"
-              class="card-image"
+              class="imagen-tarjeta"
             />
-            <div class="card-content">
-              <h3 class="card-title">Para cada viaje el transporte perfecto</h3>
-              <p class="card-description card2">
+            <div class="contenido-tarjeta">
+              <h3 class="titulo-tarjeta">
+                Para cada viaje el transporte perfecto
+              </h3>
+              <p class="descripcion-tarjeta tarjeta2">
                 Comodidad y seguridad en cada traslado. Contamos con una flota
                 moderna y operadores profesionales para tus viajes de placer o
                 negocios.
               </p>
-              <a href="#" class="card-link lato-bold">Cotizar transporte</a>
+              <a href="#" class="enlace-tarjeta lato-bold"
+                >Cotizar transporte</a
+              >
             </div>
           </article>
         </div>
-        <button class="scroll-down-btn scroll-btn-2" id="scrollBtn2">
+        <button class="boton-scroll-abajo boton-scroll-2" id="botonScroll2">
           <i class="fa-solid fa-chevron-down"></i>
         </button>
       </section>
 
       <section class="contenido-siguiente nosotros" id="seccionAdicional">
         <h2 class="titulo-parte-tres">¿Por qué elegirnos?</h2>
-        <div class="cards-grid">
-          <article class="card card-tercera">
-            <i class="fa-regular fa-heart card-image2"></i>
-            <div class="card-content">
-              <h3 class="card-title">Expertos locales</h3>
-              <p class="card-description card2">
+        <div class="cuadricula-tarjetas">
+          <article class="tarjeta tarjeta-tercera">
+            <i class="fa-regular fa-heart imagen-tarjeta2"></i>
+            <div class="contenido-tarjeta">
+              <h3 class="titulo-tarjeta">Expertos locales</h3>
+              <p class="descripcion-tarjeta tarjeta2">
                 Nacidos y criados en Oaxaca, conocemos los secretos mejor
                 guardados y las historias que dan vida a cada lugar.
               </p>
             </div>
           </article>
 
-          <article class="card card-tercera">
-            <i class="fa-solid fa-shield-heart card-image2"></i>
-            <div class="card-content">
-              <h3 class="card-title">Calidad y seguridad</h3>
-              <p class="card-description card2">
+          <article class="tarjeta tarjeta-tercera">
+            <i class="fa-solid fa-shield-heart imagen-tarjeta2"></i>
+            <div class="contenido-tarjeta">
+              <h3 class="titulo-tarjeta">Calidad y seguridad</h3>
+              <p class="descripcion-tarjeta tarjeta2">
                 Nuestra flota moderna y equipo de profesionales están
                 comprometidos con tu bienestar en cada momento.
               </p>
             </div>
           </article>
 
-          <article class="card card-tercera">
-            <i class="fa-solid fa-people-group card-image2"></i>
-            <div class="card-content">
-              <h3 class="card-title">Conexiones auténticas</h3>
-              <p class="card-description card2">
+          <article class="tarjeta tarjeta-tercera">
+            <i class="fa-solid fa-people-group imagen-tarjeta2"></i>
+            <div class="contenido-tarjeta">
+              <h3 class="titulo-tarjeta">Conexiones auténticas</h3>
+              <p class="descripcion-tarjeta tarjeta2">
                 Colaboramos con artesanos y guías locales, asegurando
                 experiencias genuinas y un impacto positivo en nuestras
                 comunidades.
               </p>
             </div>
           </article>
-          <button class="scroll-down-btn scroll-btn-3" id="scrollBtn3">
+          <button class="boton-scroll-abajo boton-scroll-3" id="botonScroll3">
             <i class="fa-solid fa-chevron-down"></i>
           </button>
         </div>
@@ -150,7 +155,7 @@
         <h2 class="titulo-parte-tres ultima-parte">
           ¿Listos para colaborar y viajar con nosotros?
         </h2>
-        <div class="cards-grid"></div>
+        <div class="cuadricula-tarjetas"></div>
       </section>
     </main>
 

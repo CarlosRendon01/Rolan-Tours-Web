@@ -7,6 +7,7 @@
 body {
   font-family: Arial, sans-serif;
   width: 100%;
+  background-color: #74092d;
 }
 
 .header-principal {
@@ -62,6 +63,9 @@ body {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
 }
+.btn-tours:hover i {
+  color: #e74c3c;
+}
 
 .header-principal-derecha {
   display: flex;
@@ -91,12 +95,12 @@ body {
 }
 
 /* Dropdown Tours */
-.dropdown-tours {
+.menu-desplegable-tours {
   position: relative;
   display: inline-block;
 }
 
-.dropdown-content {
+.menu-desplegable-contenido-tours {
   display: none;
   position: absolute;
   top: 100%;
@@ -111,7 +115,7 @@ body {
   animation: desplegar 0.3s ease-out;
 }
 
-.dropdown-content a {
+.menu-desplegable-contenido-tours a {
   color: #333;
   padding: 14px 20px;
   text-decoration: none;
@@ -121,12 +125,12 @@ body {
   transition: all 0.2s ease;
 }
 
-.dropdown-content a:hover {
+.menu-desplegable-contenido-tours a:hover {
   background-color: #071d42;
   color: #ffffff;
 }
 
-.dropdown-tours.active .dropdown-content {
+.menu-desplegable-tours.active .menu-desplegable-contenido-tours {
   display: block;
 }
 
@@ -134,14 +138,14 @@ main {
   margin-top: 100px;
 }
 
-.hero-section {
+.primer-seccion-principal {
   position: relative;
   width: 100%;
   height: 544px;
   overflow: visible;
 }
 
-.hero-image {
+.primer-seccion-imagen-principal {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -151,7 +155,7 @@ main {
   box-shadow: 0 0 15px 8px rgba(0, 0, 0, 0.08);
 }
 
-.hero-content {
+.primer-contenido-principal {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -161,7 +165,7 @@ main {
   z-index: 2;
 }
 
-.hero-content h1 {
+.primer-contenido-principal h1 {
   font-family: "Mochiy Pop One", sans-serif;
   font-size: 64px;
   font-weight: 900;
@@ -170,7 +174,7 @@ main {
   line-height: 1.2;
 }
 
-.hero-content .subtitulo {
+.primer-contenido-principal .subtitulo {
   font-size: 18px;
   font-weight: 300;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
@@ -178,7 +182,7 @@ main {
   margin: 0;
 }
 
-.scroll-down-btn {
+.boton-scroll-abajo {
   position: absolute;
   bottom: 30px;
   left: 50%;
@@ -197,12 +201,12 @@ main {
   animation: bounce 2s infinite;
 }
 
-.scroll-down-btn:hover {
+.boton-scroll-abajo:hover {
   background-color: rgba(255, 255, 255, 0.4);
   transform: translateX(-50%) scale(1.1);
 }
 
-.scroll-down-btn i {
+.boton-scroll-abajo i {
   color: #ffffff;
   font-size: 24px;
 }
@@ -219,12 +223,12 @@ main {
 }
 
 /*Tarjetas segunda parte*/
-.cards-grid {
+.cuadricula-tarjetas {
   display: flex;
   gap: 30px;
 }
 
-.card {
+.tarjeta {
   height: 350px;
   width: 250px;
   border: 1px solid #ffffff;
@@ -234,23 +238,23 @@ main {
   cursor: pointer;
 }
 
-.card:hover {
+.tarjeta:hover {
   transform: translateY(-8px);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
   border-color: #f0f0f0;
 }
 
-.card-image {
+.imagen-tarjeta {
   height: 20%;
   width: 100%;
   object-fit: contain;
 }
 
-.card-content {
+.contenido-tarjeta {
   margin-top: 20px;
 }
 
-.card-title {
+.titulo-tarjeta {
   width: 100%;
   height: 20px;
   text-align: center;
@@ -262,7 +266,8 @@ main {
   margin: 0 0 15px 0;
   line-height: 1.2;
 }
-.card-description {
+
+.descripcion-tarjeta {
   font-family: sans-serif;
   margin-top: 40px;
   margin-bottom: 30px;
@@ -270,7 +275,7 @@ main {
   color: #ffffff;
 }
 
-.card-link {
+.enlace-tarjeta {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -289,7 +294,7 @@ main {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.card-link:hover {
+.enlace-tarjeta:hover {
   background-color: #ffffff;
   color: #581109;
   transform: translateY(-2px);
@@ -297,7 +302,7 @@ main {
   border-color: #ffffff;
 }
 
-.card-link:active {
+.enlace-tarjeta:active {
   transform: translateY(0);
   box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
 }
@@ -306,7 +311,7 @@ main {
 
 /*Empieza tercera parte*/
 
-i.card-image2 {
+i.imagen-tarjeta2 {
   display: flex;
   height: 20%;
   width: 100%;
@@ -316,7 +321,8 @@ i.card-image2 {
   align-items: center;
   color: #ffffff;
 }
-.card-description.card2 {
+
+.descripcion-tarjeta.tarjeta2 {
   text-align: center;
 }
 
@@ -325,6 +331,7 @@ i.card-image2 {
   justify-content: flex-start;
   padding-top: 80px;
 }
+
 .titulo-parte-tres {
   margin-top: 40px;
   font-size: 48px;
@@ -334,10 +341,12 @@ i.card-image2 {
   width: 100%;
   color: #ffffff;
 }
-.card-tercera {
+
+.tarjeta-tercera {
   border: none;
 }
-.scroll-btn-3 {
+
+.boton-scroll-3 {
   position: absolute;
   bottom: 60px;
   left: 50%;
@@ -371,12 +380,15 @@ i.card-image2 {
   justify-content: center;
   background-image: url("./imagenes/Fondo\ Rojo.png");
 }
+
 .contenido-footer {
   display: flex;
 }
+
 .logo-derechos {
   margin-left: 20px;
 }
+
 .dudas {
   margin: auto;
   margin-top: 35px;
@@ -389,10 +401,12 @@ i.card-image2 {
   object-fit: contain;
   filter: brightness(0) invert(1);
 }
+
 .parrafo-footer {
   color: #ffffff;
   font-size: 13px;
 }
+
 .redes-contacto {
   display: flex;
   gap: 20px;
@@ -404,9 +418,11 @@ i.card-image2 {
 .logo-facebook {
   width: 40px;
 }
+
 .logo-instagram {
   width: 40px;
 }
+
 .logo-whatsapp {
   width: 40px;
 }
@@ -416,7 +432,8 @@ i.card-image2 {
 }
 
 /*Termina la parte del footer*/
-.hero-content .contactanos {
+
+.primer-contenido-principal .contactanos {
   font-family: sans-serif;
   margin: 20px;
   padding: 13px;
@@ -431,7 +448,7 @@ i.card-image2 {
   transition: all 0.3s ease;
 }
 
-.hero-content .contactanos:hover {
+.primer-contenido-principal .contactanos:hover {
   background-color: #ffffff;
   color: #000000;
   transform: translateY(-3px);
@@ -460,12 +477,42 @@ i.card-image2 {
   border-color: #ffffff;
 }
 
-.scroll-btn-2 {
+.boton-scroll-2 {
   position: absolute;
   bottom: 30px;
   left: 50%;
 }
+.btn-tours i {
+  font-size: 20px;
+  align-items: center;
+  margin: 0;
+  margin-left: 10px;
+  padding: 0;
+  transition: transform 0.1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
 
+.menu-desplegable-tours.active .btn-tours i {
+  transform: rotate(180deg);
+  animation: bounceRotate 0.1s ease-out forwards;
+}
+
+@keyframes bounceRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(45deg);
+  }
+  50% {
+    transform: rotate(100deg);
+  }
+  75% {
+    transform: rotate(160deg);
+  }
+  100% {
+    transform: rotate(180deg);
+  }
+}
 @keyframes desplegar {
   from {
     opacity: 0;
@@ -520,24 +567,24 @@ i.card-image2 {
     padding: 0 20px;
   }
 
-  .hero-section {
+  .primer-seccion-principal {
     height: 300px;
   }
 
-  .hero-content h1 {
+  .primer-contenido-principal h1 {
     font-size: 36px;
   }
 
-  .hero-content .subtitulo {
+  .primer-contenido-principal .subtitulo {
     font-size: 14px;
   }
 
-  .scroll-down-btn {
+  .boton-scroll-abajo {
     width: 50px;
     height: 50px;
   }
 
-  .scroll-down-btn i {
+  .boton-scroll-abajo i {
     font-size: 20px;
   }
 
