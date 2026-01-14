@@ -20,7 +20,7 @@
   <body>
     <header class="header-principal">
       <div class="header-principal-izquierda">
-        <img src="./imagenes/LogoEm.png" alt="Logo Rolan Tours" />
+        <img src="./imagenes/LogoEm.webp" alt="Logo Rolan Tours" />
       </div>
       <div class="header-principal-derecha">
         <button class="btn-transporte">Transporte</button>
@@ -30,18 +30,57 @@
           </button>
 
           <div class="menu-desplegable-contenido-tours">
-            <a href="./ToursImperdibles.html">Tours imperdibles de Oaxaca</a>
-            <a href="./DiaDeMuertos.html">Tours de Día de muertos 2025</a>
-            <a href="./Experiencias.html">Experiencias a tu medida</a>
+            <a href="./Tours_Imperdibles/ToursImperdibles.html"
+              >Tours imperdibles de Oaxaca</a
+            >
+            <a href="./Dia_Muertos/DiaDeMuertos.html"
+              >Tours de Día de muertos 2025</a
+            >
+            <a href="./Experiencias/Experiencias.html"
+              >Experiencias a tu medida</a
+            >
           </div>
         </div>
       </div>
+      <button class="btn-hamburguesa" id="btnHamburguesa">
+        <i class="fa-solid fa-bars"></i>
+      </button>
     </header>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <button class="btn-cerrar-sidebar" id="btnCerrarSidebar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="sidebar-contenido">
+        <button class="btn-transporte-sidebar">Transporte</button>
+
+        <div class="menu-desplegable-tours-sidebar">
+          <button class="btn-tours-sidebar">
+            Tours <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <div class="menu-desplegable-contenido-tours-sidebar">
+            <a href="./Tours_Imperdibles/ToursImperdibles.html"
+              >Tours imperdibles de Oaxaca</a
+            >
+            <a href="./Dia_Muertos/DiaDeMuertos.html"
+              >Tours de Día de muertos 2025</a
+            >
+            <a href="./Experiencias/Experiencias.html"
+              >Experiencias a tu medida</a
+            >
+          </div>
+        </div>
+      </div>
+    </aside>
 
     <main>
       <section class="primer-seccion-principal">
         <img
-          src="./imagenes/Principal4.jpg"
+          src="./imagenes/Principal4.webp"
           alt="Imagen principal"
           class="primer-seccion-imagen-principal"
         />
@@ -63,7 +102,7 @@
         <div class="cuadricula-tarjetas">
           <article class="tarjeta">
             <img
-              src="./imagenes/LogoRolanTours.png"
+              src="./imagenes/LogoRolanTours.webp"
               alt="Imagen rolan tours principal"
               class="imagen-tarjeta"
             />
@@ -74,7 +113,9 @@
                 diseñadas por expertos locales para vivir la auténtica cultura
                 oaxaqueña.
               </p>
-              <a href="./ExplorarTours.html" class="enlace-tarjeta"
+              <a
+                href="./Explorar_Tours/ExplorarTours.html"
+                class="enlace-tarjeta explorar-tour-b"
                 >Explora nuestros tours</a
               >
             </div>
@@ -82,7 +123,7 @@
 
           <article class="tarjeta">
             <img
-              src="./imagenes/logo-rolan-transporte.png"
+              src="./imagenes/logo-rolan-transporte.webp"
               alt="Imagen rolan tours principal"
               class="imagen-tarjeta"
             />
@@ -163,7 +204,7 @@
       <div class="contenido-footer">
         <div class="logo-derechos">
           <img
-            src="./imagenes/LogoEm.png"
+            src="./imagenes/LogoEm.webp"
             alt="Logo empresa footer"
             class="logo-footer"
           />
@@ -182,7 +223,7 @@
             target="_blank"
             ><img
               class="logo-facebook"
-              src="./imagenes/Facebook_Logo.png"
+              src="./imagenes/Facebook_Logo.webp"
               alt="facebook-rolantours"
           /></a>
           <a
@@ -191,13 +232,13 @@
             target="_blank"
             ><img
               class="logo-instagram"
-              src="./imagenes/Instagram.png"
+              src="./imagenes/Instagram.webp"
               alt="instagram-rolantours"
           /></a>
           <a class="redes" href="https://wa.me/+529516145411" target="_blank"
             ><img
               class="logo-whatsapp"
-              src="./imagenes/WhatsApp.png"
+              src="./imagenes/WhatsApp.webp"
               alt="whatsapp-rolantours"
               ;
           /></a>

@@ -10,6 +10,10 @@ body {
   background-color: #74092d;
 }
 
+main {
+  margin-top: 100px;
+}
+
 .header-principal {
   position: fixed;
   top: 0;
@@ -17,17 +21,14 @@ body {
   right: 0;
   height: 100px;
   padding: 0 50px;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   background: linear-gradient(to bottom, #ffffff 0%, #fafafa 100%);
   border-bottom: 3px solid #581109;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-
   animation: bajar 0.6s ease-out forwards;
-  background-image: url("./imagenes/Fondo Rojo.png");
+  background-image: url("./imagenes/Fondo Rojo.webp");
   z-index: 1000;
 }
 
@@ -35,36 +36,6 @@ body {
   height: 80px;
   object-fit: contain;
   filter: brightness(0) invert(1);
-}
-
-.btn-transporte,
-.btn-tours {
-  padding: 12px 24px;
-  margin: 0 8px;
-
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 16px;
-  font-weight: 600;
-
-  color: #ffffff;
-  background-color: transparent;
-
-  border: none;
-  border-radius: 10px;
-
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.btn-transporte:hover,
-.btn-tours:hover {
-  background-color: #ffffff;
-  color: #e74c3c;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
-}
-.btn-tours:hover i {
-  color: #e74c3c;
 }
 
 .header-principal-derecha {
@@ -87,17 +58,49 @@ body {
   transform: scale(1.15);
 }
 
-/*Fuentes*/
-.lato-bold {
-  font-family: "Lato", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+.btn-transporte,
+.btn-tours {
+  padding: 12px 24px;
+  margin: 0 8px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: transparent;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
-/* Dropdown Tours */
+.btn-transporte:hover,
+.btn-tours:hover {
+  background-color: #ffffff;
+  color: #e74c3c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+.btn-tours:hover i {
+  color: #e74c3c;
+}
+
+.btn-tours i {
+  font-size: 20px;
+  align-items: center;
+  margin: 0 0 0 10px;
+  padding: 0;
+  transition: transform 0.1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
 .menu-desplegable-tours {
   position: relative;
   display: inline-block;
+}
+
+.menu-desplegable-tours.active .btn-tours i {
+  transform: rotate(180deg);
+  animation: bounceRotate 0.1s ease-out forwards;
 }
 
 .menu-desplegable-contenido-tours {
@@ -132,10 +135,6 @@ body {
 
 .menu-desplegable-tours.active .menu-desplegable-contenido-tours {
   display: block;
-}
-
-main {
-  margin-top: 100px;
 }
 
 .primer-seccion-principal {
@@ -182,6 +181,34 @@ main {
   margin: 0;
 }
 
+.explora-servicios,
+.primer-contenido-principal .contactanos {
+  font-family: sans-serif;
+  margin: 20px;
+  padding: 13px;
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #ffffff;
+  font-weight: 600;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primer-contenido-principal .contactanos {
+  margin-right: 90px;
+  border: 1px solid #989898;
+}
+
+.explora-servicios:hover,
+.primer-contenido-principal .contactanos:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+  border-color: #ffffff;
+}
+
 .boton-scroll-abajo {
   position: absolute;
   bottom: 30px;
@@ -211,6 +238,18 @@ main {
   font-size: 24px;
 }
 
+.boton-scroll-2 {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+}
+
+.boton-scroll-3 {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+}
+
 .contenido-siguiente {
   position: relative;
   min-height: 100vh;
@@ -219,10 +258,26 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url("./imagenes/Fondo\ Rojo.png");
+  background-image: url("./imagenes/Fondo\ Rojo.webp");
 }
 
-/*Tarjetas segunda parte*/
+.contenido-siguiente.nosotros {
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 80px;
+}
+
+.contenido-siguiente-footer {
+  position: relative;
+  min-height: 80vh;
+  padding: 80px 50px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("./imagenes/Fondo\ Rojo.webp");
+}
+
 .cuadricula-tarjetas {
   display: flex;
   gap: 30px;
@@ -244,10 +299,25 @@ main {
   border-color: #f0f0f0;
 }
 
+.tarjeta-tercera {
+  border: none;
+}
+
 .imagen-tarjeta {
   height: 20%;
   width: 100%;
   object-fit: contain;
+}
+
+i.imagen-tarjeta2 {
+  display: flex;
+  height: 20%;
+  width: 100%;
+  font-size: 40px;
+  object-fit: contain;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
 }
 
 .contenido-tarjeta {
@@ -273,6 +343,10 @@ main {
   margin-bottom: 30px;
   text-align: justify;
   color: #ffffff;
+}
+
+.descripcion-tarjeta.tarjeta2 {
+  text-align: center;
 }
 
 .enlace-tarjeta {
@@ -307,31 +381,6 @@ main {
   box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
 }
 
-/*Termina segunda parte*/
-
-/*Empieza tercera parte*/
-
-i.imagen-tarjeta2 {
-  display: flex;
-  height: 20%;
-  width: 100%;
-  font-size: 40px;
-  object-fit: contain;
-  justify-content: center;
-  align-items: center;
-  color: #ffffff;
-}
-
-.descripcion-tarjeta.tarjeta2 {
-  text-align: center;
-}
-
-.contenido-siguiente.nosotros {
-  flex-direction: column;
-  justify-content: flex-start;
-  padding-top: 80px;
-}
-
 .titulo-parte-tres {
   margin-top: 40px;
   font-size: 48px;
@@ -342,43 +391,51 @@ i.imagen-tarjeta2 {
   color: #ffffff;
 }
 
-.tarjeta-tercera {
-  border: none;
-}
-
-.boton-scroll-3 {
-  position: absolute;
-  bottom: 60px;
-  left: 50%;
-}
-
-/*Termina tercera parte*/
-
-/*Comienza parte cuatro*/
-
 .ultima-parte {
   margin-top: 100px;
 }
 
-/*Termina parte cuatro*/
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.carousel-arrows {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
 
-/*Empieza la parte del footer*/
+.carousel-arrow {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  pointer-events: all;
+}
+
+.carousel-arrow:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  transform: scale(1.1);
+}
+
+.carousel-arrow i {
+  color: #ffffff;
+}
 
 .footer {
   width: 100%;
   height: 100px;
   background-color: #6d0729;
-}
-
-.contenido-siguiente-footer {
-  position: relative;
-  min-height: 80vh;
-  padding: 80px 50px;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-image: url("./imagenes/Fondo\ Rojo.png");
 }
 
 .contenido-footer {
@@ -387,12 +444,6 @@ i.imagen-tarjeta2 {
 
 .logo-derechos {
   margin-left: 20px;
-}
-
-.dudas {
-  margin: auto;
-  margin-top: 35px;
-  color: #ffffff;
 }
 
 .logo-footer {
@@ -407,6 +458,16 @@ i.imagen-tarjeta2 {
   font-size: 13px;
 }
 
+.dudas {
+  margin: auto;
+  margin-top: 35px;
+  color: #ffffff;
+}
+
+.dudas-contacto {
+  font-weight: 600;
+}
+
 .redes-contacto {
   display: flex;
   gap: 20px;
@@ -415,85 +476,173 @@ i.imagen-tarjeta2 {
   margin-top: 30px;
 }
 
-.logo-facebook {
-  width: 40px;
-}
-
-.logo-instagram {
-  width: 40px;
-}
-
+.logo-facebook,
+.logo-instagram,
 .logo-whatsapp {
   width: 40px;
 }
 
-.dudas-contacto {
-  font-weight: 600;
-}
-
-/*Termina la parte del footer*/
-
-.primer-contenido-principal .contactanos {
-  font-family: sans-serif;
-  margin: 20px;
-  padding: 13px;
-  margin-right: 90px;
-
-  background-color: #ffffff;
-  color: #000000;
-  border: 1px solid #989898;
-  font-weight: 600;
-  border-radius: 7px;
+.btn-hamburguesa {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 28px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  padding: 10px;
+  transition: transform 0.3s ease;
+  z-index: 1001;
 }
 
-.primer-contenido-principal .contactanos:hover {
-  background-color: #ffffff;
-  color: #000000;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
-  border-color: #ffffff;
+.btn-hamburguesa:hover {
+  transform: scale(1.1);
 }
 
-.explora-servicios {
-  font-family: sans-serif;
-  margin: 20px;
-  padding: 13px;
-  background-color: #ffffff;
-  color: #000000;
-  border: 1px solid #ffffff;
-  font-weight: 600;
-  border-radius: 7px;
-  cursor: pointer;
-  transition: all 0.3s ease;
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 280px;
+  height: 100vh;
+  background-color: #6d0729;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.3);
+  transition: right 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 1002;
+  padding-top: 80px;
+  overflow-y: auto;
 }
 
-.explora-servicios:hover {
-  background-color: #ffffff;
-  color: #000000;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
-  border-color: #ffffff;
+.sidebar.active {
+  right: 0;
 }
 
-.boton-scroll-2 {
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+  z-index: 1001;
+}
+
+.sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.btn-cerrar-sidebar {
   position: absolute;
-  bottom: 30px;
-  left: 50%;
-}
-.btn-tours i {
-  font-size: 20px;
-  align-items: center;
-  margin: 0;
-  margin-left: 10px;
-  padding: 0;
-  transition: transform 0.1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
 }
 
-.menu-desplegable-tours.active .btn-tours i {
+.btn-cerrar-sidebar:hover {
+  transform: rotate(90deg);
+}
+
+.sidebar-contenido {
+  padding: 20px;
+}
+
+.sidebar .btn-transporte-sidebar {
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 15px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.sidebar .btn-transporte-sidebar:hover {
+  background-color: #ffffff;
+  color: #6d0729;
+}
+
+.sidebar .menu-desplegable-tours-sidebar {
+  margin-bottom: 15px;
+}
+
+.sidebar .btn-tours-sidebar {
+  width: 100%;
+  padding: 16px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sidebar .btn-tours-sidebar:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar .btn-tours-sidebar i {
+  transition: transform 0.3s ease;
+  font-size: 18px;
+  padding: 0;
+  margin: 0;
+  color: #ffffff;
+}
+
+.sidebar .menu-desplegable-tours-sidebar.active .btn-tours-sidebar i {
   transform: rotate(180deg);
-  animation: bounceRotate 0.1s ease-out forwards;
+}
+
+.sidebar .menu-desplegable-contenido-tours-sidebar {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.sidebar
+  .menu-desplegable-tours-sidebar.active
+  .menu-desplegable-contenido-tours-sidebar {
+  max-height: 300px;
+}
+
+.sidebar .menu-desplegable-contenido-tours-sidebar a {
+  display: block;
+  padding: 14px 20px;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.sidebar .menu-desplegable-contenido-tours-sidebar a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left-color: #ffffff;
+  padding-left: 25px;
 }
 
 @keyframes bounceRotate {
@@ -513,6 +662,7 @@ i.imagen-tarjeta2 {
     transform: rotate(180deg);
   }
 }
+
 @keyframes desplegar {
   from {
     opacity: 0;
@@ -562,37 +712,458 @@ i.imagen-tarjeta2 {
   }
 }
 
-@media (max-width: 768px) {
-  .header-principal {
-    padding: 0 20px;
+@media (max-width: 1024px) {
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: url("./imagenes/Fondo\ Rojo.webp");
   }
 
-  .primer-seccion-principal {
-    height: 300px;
+  .header-principal {
+    padding: 0 0px;
+    box-sizing: border-box;
+  }
+
+  .cuadricula-tarjetas {
+    scale: 0.8;
+    text-align: center;
   }
 
   .primer-contenido-principal h1 {
-    font-size: 36px;
+    font-size: 100px;
   }
 
   .primer-contenido-principal .subtitulo {
-    font-size: 14px;
+    font-size: 26px;
+  }
+
+  .primer-seccion-principal {
+    height: 40vh;
+  }
+
+  .titulo-parte-tres {
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 60px;
+  }
+
+  .ultima-parte {
+    margin-top: 0;
+  }
+
+  .tarjeta {
+    width: 330px;
+    height: 380px;
+  }
+
+  .contenido-siguiente {
+    padding: 80px 40px 20px 40px;
+    min-height: 50vh;
+  }
+
+  .contenido-siguiente.nosotros {
+    padding: 80px 40px 40px 40px;
+    min-height: 50vh;
+  }
+
+  .contenido-siguiente-footer.nosotros {
+    padding: 80px 40px;
+    min-height: 40vh;
   }
 
   .boton-scroll-abajo {
+    display: none;
+  }
+
+  .footer {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    padding: 0 30px;
+  }
+
+  .contenido-footer {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .logo-derechos {
+    align-items: center;
+  }
+
+  .logo-footer {
+    max-width: 150px;
+    margin-bottom: 15px;
+  }
+
+  .parrafo-footer {
+    font-size: 14px;
+  }
+
+  .dudas {
+    order: 2;
+    margin-top: 0;
+  }
+
+  .dudas-contacto,
+  .dudas-contacto2 {
+    font-size: 15px;
+  }
+
+  .redes-contacto {
+    order: 3;
+    gap: 20px;
+    margin-bottom: 20px;
+    justify-content: center;
+  }
+
+  .logo-facebook,
+  .logo-instagram,
+  .logo-whatsapp {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media (max-width: 834px) {
+  .header-principal {
+    padding: 0 20px;
+    height: 80px;
+  }
+
+  .header-principal-izquierda img {
+    height: 60px;
+  }
+
+  .header-principal-derecha {
+    display: none;
+  }
+
+  .btn-transporte,
+  .btn-tours {
+    padding: 10px 16px;
+    font-size: 14px;
+    margin: 0 5px;
+  }
+
+  main {
+    margin-top: 80px;
+  }
+
+  .primer-seccion-principal {
+    height: 400px;
+  }
+
+  .primer-contenido-principal h1 {
+    font-size: 40px;
+  }
+
+  .primer-contenido-principal .subtitulo {
+    margin-top: 40px;
+    margin-bottom: 50px;
+  }
+
+  .explora-servicios,
+  .primer-contenido-principal .contactanos {
+    padding: 11px 16px;
+    font-size: 13px;
+    margin: 12px;
+  }
+
+  .primer-contenido-principal .contactanos {
+    margin-right: 12px;
+  }
+
+  .boton-scroll-abajo {
+    display: none;
+  }
+
+  .contenido-siguiente,
+  .contenido-siguiente.nosotros,
+  .contenido-siguiente-footer.nosotros {
+    margin-top: 0;
+    padding: 50px 25px;
+    min-height: auto;
+  }
+
+  .titulo-parte-tres {
+    font-size: 32px;
+    margin: 30px 0 40px;
+    padding: 0 15px;
+  }
+
+  .cuadricula-tarjetas {
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .tarjeta {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    min-height: 320px;
+    padding: 15px;
+  }
+
+  .titulo-tarjeta {
+    font-size: 15px;
+    height: auto;
+  }
+
+  .descripcion-tarjeta {
+    font-size: 14px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+  }
+
+  .enlace-tarjeta {
+    font-size: 14px;
+    height: 50px;
+    width: 85%;
+  }
+
+  .enlace-tarjeta.explorar-tour-b {
+    margin-top: 40px;
+  }
+
+  #contenidoSiguiente .tarjeta {
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    opacity: 1;
+    transform-style: preserve-3d;
+  }
+
+  #contenidoSiguiente .cuadricula-tarjetas {
+    perspective: 1200px;
+  }
+
+  .carousel-arrows {
+    padding: 0 15px;
+  }
+
+  .carousel-arrow {
     width: 50px;
     height: 50px;
   }
 
-  .boton-scroll-abajo i {
+  .carousel-arrow i {
+    font-size: 22px;
+  }
+
+  #seccionAdicional .cuadricula-tarjetas {
+    gap: 15px;
+  }
+
+  .tarjeta-tercera {
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .tarjeta-tercera .contenido-tarjeta {
+    margin-top: 15px;
+  }
+
+  .tarjeta-tercera .descripcion-tarjeta {
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .tarjeta-tercera i.imagen-tarjeta2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+
+  .menu-desplegable-contenido-tours {
+    min-width: 230px;
+  }
+
+  .menu-desplegable-contenido-tours a {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .contenido-footer {
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .logo-derechos {
+    margin-left: 0;
+  }
+
+  .dudas {
+    margin: 0;
+    margin-top: 20px;
+  }
+
+  .redes-contacto {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .primer-contenido-principal h1 {
+    font-size: 30px;
+  }
+  .primer-contenido-principal .subtitulo {
+    font-size: 15px;
+  }
+  .primer-contenido-principal .explora-servicios {
+    font-size: 10px;
+  }
+  .primer-contenido-principal .contactanos {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-principal {
+    padding: 0 15px;
+    height: 70px;
+  }
+
+  .header-principal-izquierda img {
+    height: 50px;
+  }
+
+  .btn-transporte,
+  .btn-tours {
+    display: none;
+  }
+
+  main {
+    margin-top: 70px;
+  }
+
+  .primer-seccion-principal {
+    height: 500px;
+    margin-bottom: 0;
+  }
+
+  .primer-contenido-principal h1 {
+    font-size: 32px;
+  }
+
+  .primer-contenido-principal .subtitulo {
+    font-size: 13px;
+    padding: 0 20px;
+    margin: 50px 0 100px;
+  }
+
+  .explora-servicios,
+  .primer-contenido-principal .contactanos {
+    padding: 10px 14px;
+    font-size: 12px;
+    margin: 10px;
+  }
+
+  .contenido-siguiente,
+  .contenido-siguiente.nosotros,
+  .contenido-siguiente-footer.nosotros {
+    margin-top: 0;
+    padding: 40px 0;
+    min-height: auto;
+  }
+
+  .titulo-parte-tres {
+    font-size: 26px;
+    margin: 20px 0 30px;
+    padding: 0 10px;
+  }
+
+  .tarjeta {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    min-height: 400px;
+    padding: 15px;
+  }
+
+  .titulo-tarjeta {
+    font-size: 14px;
+  }
+
+  .descripcion-tarjeta {
+    font-size: 14px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .enlace-tarjeta {
+    font-size: 13px;
+    height: 48px;
+    width: 85%;
+  }
+
+  .enlace-tarjeta.explorar-tour-b {
+    margin-top: 52px;
+  }
+
+  .carousel-arrows {
+    padding: 0 10px;
+  }
+
+  .carousel-arrow {
+    width: 45px;
+    height: 45px;
+  }
+
+  .carousel-arrow i {
     font-size: 20px;
   }
 
-  .contenido-siguiente {
-    padding: 40px 20px;
+  #seccionAdicional .cuadricula-tarjetas {
+    gap: 10px;
   }
 
-  .contenido-siguiente h2 {
+  .tarjeta-tercera {
+    padding: 12px;
+  }
+
+  .tarjeta-tercera .contenido-tarjeta {
+    margin-top: 15px;
+  }
+
+  .tarjeta-tercera .descripcion-tarjeta {
+    margin-top: 15px;
+    margin-bottom: 10px;
+  }
+
+  .tarjeta-tercera i.imagen-tarjeta2 {
     font-size: 32px;
+    margin-bottom: 10px;
+    margin-top: 112px;
+  }
+  .btn-hamburguesa {
+    display: block;
+  }
+  .sidebar .btn-transporte-sidebar,
+  .sidebar .btn-tours-sidebar {
+    border: none;
+  }
+}
+
+@media (max-width: 390px) {
+  .cuadricula-tarjetas {
+    scale: 0.9;
+  }
+  .carousel-arrow-left {
+    scale: 0.7;
+  }
+  .carousel-arrow-right {
+    scale: 0.7;
+  }
+  .btn-hamburguesa {
+    display: block;
+  }
+  .sidebar .btn-transporte-sidebar,
+  .sidebar .btn-tours-sidebar {
+    border: none;
   }
 }

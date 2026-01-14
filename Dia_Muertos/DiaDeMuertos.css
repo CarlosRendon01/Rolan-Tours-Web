@@ -1,0 +1,535 @@
+.primer-seccion-dia-muertos {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  margin-top: 100px;
+  overflow: visible;
+  background: url("../imagenes_dia_de_muertos/Fondo_Azul.webp");
+  margin-bottom: -100px;
+}
+
+.primer-contenido-dia-muertos {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ddc57a;
+  z-index: 2;
+  width: 100%;
+}
+
+.primer-contenido-dia-muertos h1 {
+  font-family: "Mochiy Pop One", sans-serif;
+  font-size: 40px;
+  font-weight: 900;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8);
+  margin: 0 0 15px 0;
+  line-height: 1.2;
+  width: 100%;
+  padding: 0;
+  color: #e98707;
+}
+
+.primer-contenido-dia-muertos .subtitulo-dia-muertos {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  margin: 0;
+}
+
+.seccion-tours-dia-muertos {
+  position: relative;
+  min-height: 100vh;
+  padding: 20px 50px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../imagenes_dia_de_muertos/Fondo_Azul.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.contenido-tarjetas-dia-muertos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  width: 100%;
+  padding: 50px;
+}
+
+.tarjeta-tour {
+  background: #000000;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(124, 45, 146, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  border: 3px solid #e98707;
+  height: 950px;
+}
+
+.tarjeta-tour:hover {
+  transform: translateY(-12px) !important;
+  box-shadow: 0 6px 20px rgba(124, 45, 146, 0.5);
+  border-color: #e98707;
+}
+
+.imagen-tour {
+  width: 100%;
+  height: 280px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #000000;
+  border-bottom: 3px solid #e98707;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagen-tour img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta-tour:hover .imagen-tour img {
+  transform: scale(1.1);
+}
+
+.contenido-tarjeta {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.titulo-tour {
+  font-family: sans-serif;
+  font-size: 15px;
+  color: #e98707;
+  margin: 0;
+  line-height: 1.3;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+  min-height: 40px;
+}
+
+.descripcion-tour {
+  font-size: 12px;
+  color: #ffffff;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.seccion-incluye {
+  flex-shrink: 0;
+  margin-top: auto;
+}
+
+.seccion-incluye h4 {
+  font-size: 13px;
+  color: #e98707;
+  margin: 0 0 6px 0;
+  font-weight: 600;
+}
+
+.lista-incluye,
+.lista-no-incluye {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 6px 0;
+}
+
+.lista-incluye li,
+.lista-no-incluye li {
+  font-size: 11px;
+  padding: 3px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e98707;
+}
+
+.lista-incluye i {
+  color: #22c55e;
+  font-size: 10px;
+}
+
+.lista-no-incluye li {
+  color: #ffffff;
+}
+
+.lista-no-incluye i {
+  color: #ef4444;
+  font-size: 10px;
+}
+
+.detalles-tour {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 2px solid #e98707;
+  border-bottom: 2px solid #e98707;
+  flex-shrink: 0;
+}
+
+.item-detalle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.item-detalle i {
+  color: #e98707;
+  font-size: 13px;
+}
+
+.seccion-precio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding-top: 10px;
+  flex-shrink: 0;
+}
+
+.precio-tour {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e98707;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.etiqueta-precio {
+  font-size: 11px;
+  color: #ffffff;
+}
+
+.carousel-arrows-muertos {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  padding: 0 15px;
+  z-index: 10;
+}
+
+.carousel-arrow-muertos {
+  background-color: rgba(233, 135, 7, 0.3);
+  border: 2px solid #e98707;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  pointer-events: all;
+}
+
+.carousel-arrow-muertos:hover {
+  background-color: rgba(233, 135, 7, 0.5);
+  transform: scale(1.1);
+}
+
+.carousel-arrow-muertos i {
+  color: #e98707;
+  font-size: 22px;
+}
+
+@media (max-width: 1024px) {
+  .primer-seccion-dia-muertos {
+    height: 180px;
+    margin-top: 100px;
+  }
+
+  .primer-contenido-dia-muertos h1 {
+    font-size: 35px;
+    padding: 0 30px;
+  }
+
+  .primer-contenido-dia-muertos .subtitulo-dia-muertos {
+    font-size: 16px;
+    padding: 0 30px;
+  }
+
+  .seccion-tours-dia-muertos {
+    padding: 40px 30px;
+  }
+
+  .contenido-tarjetas-dia-muertos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 30px;
+  }
+
+  .tarjeta-tour {
+    max-width: 100%;
+    height: 930px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    -webkit-font-smoothing: subpixel-antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transform: translateZ(0);
+  }
+
+  .imagen-tour {
+    height: 280px;
+  }
+}
+
+@media (max-width: 834px) {
+  .primer-seccion-dia-muertos {
+    height: 150px;
+    margin-top: 80px;
+  }
+  .header-principal-derecha {
+    display: flex;
+  }
+
+  .primer-contenido-dia-muertos h1 {
+    font-size: 28px;
+    padding: 0 20px;
+  }
+
+  .primer-contenido-dia-muertos .subtitulo-dia-muertos {
+    font-size: 14px;
+    padding: 0 20px;
+  }
+
+  .seccion-tours-dia-muertos {
+    padding: 40px 20px;
+    position: relative;
+  }
+
+  .contenido-tarjetas-dia-muertos {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 20px 0;
+    perspective: 1200px;
+  }
+
+  .tarjeta-tour {
+    width: 100%;
+    max-width: 380px;
+    height: 900px;
+    margin: 0 auto;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    opacity: 1;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    -webkit-font-smoothing: subpixel-antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .carousel-arrows-muertos {
+    display: flex;
+  }
+
+  .carousel-arrow-muertos {
+    width: 50px;
+    height: 50px;
+  }
+
+  .carousel-arrow-muertos i {
+    font-size: 22px;
+  }
+
+  .titulo-tour {
+    font-size: 14px;
+    min-height: 36px;
+  }
+
+  .descripcion-tour {
+    font-size: 11px;
+  }
+
+  .imagen-tour {
+    height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .seccion-tours-dia-muertos {
+    margin-top: 40px;
+  }
+  .header-principal-derecha {
+    display: flex;
+  }
+  .tarjeta-tour {
+    height: 820px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    -webkit-font-smoothing: subpixel-antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transform: translateZ(0);
+  }
+  .imagen-tour {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .primer-seccion-dia-muertos {
+    height: 130px;
+    margin-top: 70px;
+  }
+
+  .primer-contenido-dia-muertos h1 {
+    font-size: 22px;
+    padding: 0 15px;
+  }
+
+  .primer-contenido-dia-muertos .subtitulo-dia-muertos {
+    font-size: 12px;
+    padding: 0 15px;
+  }
+
+  .seccion-tours-dia-muertos {
+    padding: 30px 15px;
+  }
+
+  .contenido-tarjetas-dia-muertos {
+    padding: 15px 0;
+    transform: scale(0.9);
+    transform-origin: center top;
+    will-change: transform;
+  }
+
+  .tarjeta-tour {
+    max-width: 320px;
+    height: 880px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    -webkit-font-smoothing: subpixel-antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transform: translateZ(0);
+  }
+
+  .carousel-arrows-muertos {
+    padding: 0 10px;
+  }
+
+  .carousel-arrow-muertos {
+    width: 45px;
+    height: 45px;
+  }
+
+  .carousel-arrow-muertos i {
+    font-size: 20px;
+  }
+
+  .titulo-tour {
+    font-size: 13px;
+    min-height: 34px;
+  }
+
+  .descripcion-tour {
+    font-size: 11px;
+  }
+
+  .imagen-tour {
+    height: 260px;
+  }
+
+  .seccion-incluye h4 {
+    font-size: 12px;
+  }
+
+  .lista-incluye li,
+  .lista-no-incluye li {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .primer-seccion-dia-muertos {
+    height: 120px;
+    margin-top: 70px;
+  }
+
+  .primer-contenido-dia-muertos h1 {
+    font-size: 20px;
+    padding: 0 10px;
+  }
+
+  .primer-contenido-dia-muertos .subtitulo-dia-muertos {
+    font-size: 11px;
+    padding: 0 10px;
+  }
+
+  .seccion-tours-dia-muertos {
+    padding: 100px 10px;
+  }
+
+  .contenido-tarjetas-dia-muertos {
+    padding: 10px 0;
+  }
+
+  .tarjeta-tour {
+    max-width: 280px;
+    height: 930px;
+  }
+
+  .carousel-arrows-muertos {
+    padding: 0 5px;
+  }
+
+  .carousel-arrow-muertos {
+    width: 40px;
+    height: 40px;
+  }
+
+  .carousel-arrow-muertos i {
+    font-size: 18px;
+  }
+
+  .titulo-tour {
+    font-size: 12px;
+    min-height: 32px;
+  }
+
+  .descripcion-tour {
+    font-size: 10px;
+  }
+
+  .precio-tour {
+    font-size: 18px;
+  }
+
+  .etiqueta-precio {
+    font-size: 10px;
+  }
+
+  .imagen-tour {
+    height: 240px;
+  }
+
+  .contenido-tarjeta {
+    padding: 14px;
+    gap: 8px;
+  }
+
+  .seccion-incluye h4 {
+    font-size: 11px;
+  }
+
+  .lista-incluye li,
+  .lista-no-incluye li {
+    font-size: 9px;
+  }
+}
