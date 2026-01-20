@@ -10,7 +10,7 @@ const sidebarOverlay = document.getElementById("sidebarOverlay");
 const btnTransporteSidebar = document.querySelector(".btn-transporte-sidebar");
 const btnToursSidebar = document.querySelector(".btn-tours-sidebar");
 const menuDesplegableToursSidebar = document.querySelector(
-  ".menu-desplegable-tours-sidebar"
+  ".menu-desplegable-tours-sidebar",
 );
 
 function abrirSidebar() {
@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const seccionAdicional3 = document.getElementById("seccionAdicional3");
   const btnExploraServicios = document.querySelector(".explora-servicios");
   const btnContactanos = document.querySelector(".contactanos");
-  const numeroWhatsApp = "5219516145411";
+  const numeroWhatsApp = "5210101010100101";
 
   let currentSlide = 0;
   let carouselActive = false;
@@ -120,10 +120,10 @@ document.addEventListener("DOMContentLoaded", function () {
           contenidoSiguiente.appendChild(arrowsContainer);
 
           const leftArrow = contenidoSiguiente.querySelector(
-            ".carousel-arrow-left"
+            ".carousel-arrow-left",
           );
           const rightArrow = contenidoSiguiente.querySelector(
-            ".carousel-arrow-right"
+            ".carousel-arrow-right",
           );
 
           if (leftArrow) leftArrow.addEventListener("click", prevSlide);
@@ -183,7 +183,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function enviarWhatsApp(mensaje) {
     const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(
-      mensaje
+      mensaje,
     )}`;
     window.open(url, "_blank");
   }

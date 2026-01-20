@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function initCarouselMuertos() {
     const existingArrows = seccionMuertos.querySelector(
-      ".carousel-arrows-muertos"
+      ".carousel-arrows-muertos",
     );
     if (existingArrows) existingArrows.remove();
 
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const leftArrow = document.querySelector(".carousel-arrow-left-muertos");
       const rightArrow = document.querySelector(
-        ".carousel-arrow-right-muertos"
+        ".carousel-arrow-right-muertos",
       );
 
       if (leftArrow) leftArrow.addEventListener("click", prevSlideMuertos);
@@ -123,7 +123,7 @@ const dropdownTours = document.querySelector(".menu-desplegable-tours");
 const btnTransporteSidebar = document.querySelector(".btn-transporte-sidebar");
 const btnToursSidebar = document.querySelector(".btn-tours-sidebar");
 const menuDesplegableToursSidebar = document.querySelector(
-  ".menu-desplegable-tours-sidebar"
+  ".menu-desplegable-tours-sidebar",
 );
 
 function abrirSidebar() {
